@@ -14,6 +14,7 @@
   main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
   h1 { color:var(--ink); font-size:1.7em; line-height:1.25; margin:0 0 4px; }
   h2 { color:var(--ink); font-size:1.2em; margin:32px 0 8px; }
+  h3 { font-size:1.02em; margin:20px 0 4px; }
   .meta { color:var(--muted); margin:0 0 24px; }
   .lang { border-top:4px solid var(--mint); margin-top:48px; padding-top:8px; }
   ul { padding-left:22px; } li { margin:6px 0; }
@@ -27,54 +28,92 @@
 
 <section id="vi" class="lang">
 <h1>Chính sách quyền riêng tư – AI Bubble Translator</h1>
-<p class="meta">Hiệu lực từ ngày 24/11/2026 · Nhà phát triển: T&amp;C Universe · Liên hệ: duongbk24.dev@gmail.com</p>
+<p class="meta">Hiệu lực từ ngày 15/12/2026 · Nhà phát triển: T&amp;C Universe · Liên hệ: duongbk24.dev@gmail.com</p>
 
-<p>AI Bubble Translator ("ứng dụng") hiển thị một bong bóng nổi để dịch và lồng tiếng cho video bạn đang xem trong ứng dụng khác. Chính sách này giải thích ứng dụng truy cập những dữ liệu nào, dùng để làm gì và gửi đi đâu.</p>
+<p>AI Bubble Translator ("ứng dụng") hiển thị một bong bóng nổi để thuyết minh video, phiên dịch trực tiếp, dịch chữ trên màn hình và qua camera, đọc sách song ngữ và hỏi AI. Chính sách này giải thích ứng dụng truy cập những dữ liệu nào, dùng để làm gì và gửi đi đâu.</p>
 
-<h2>1. Ứng dụng không làm những việc sau</h2>
+<h2>1. Nguyên tắc chung</h2>
 <ul>
-  <li>Không yêu cầu tạo tài khoản, không thu thập tên, email, số điện thoại hay vị trí của bạn.</li>
-  <li>Không có máy chủ riêng lưu dữ liệu của bạn.</li>
-  <li>Không bán dữ liệu, không dùng dữ liệu để quảng cáo.</li>
-  <li>Không đọc nội dung tin nhắn hay các thông báo khác của bạn.</li>
-  <li>Không dùng micro để ghi âm giọng nói của bạn.</li>
+  <li>Không cần tài khoản. Ứng dụng không thu thập tên, email, số điện thoại hay vị trí của bạn.</li>
+  <li>Nhà phát triển không có máy chủ nhận hay lưu dữ liệu của bạn. Ứng dụng gửi dữ liệu <b>thẳng từ điện thoại</b> tới nền tảng AI mà bạn đã nhập API key, bằng key của chính bạn.</li>
+  <li>Không bán dữ liệu, không có quảng cáo, không dùng dữ liệu để quảng cáo.</li>
+  <li>Không đọc tin nhắn hay nội dung các thông báo khác của bạn.</li>
+  <li>Dữ liệu chỉ được gửi khi bạn dùng tính năng cần đến nó, và luôn được mã hóa khi truyền (HTTPS).</li>
 </ul>
 
-<h2>2. Dữ liệu ứng dụng truy cập và cách sử dụng</h2>
+<h2>2. Dữ liệu ứng dụng truy cập, theo từng tính năng</h2>
+
+<h3>Thuyết minh video</h3>
 <ul>
-  <li><b>Thông tin video đang phát</b> (tiêu đề, tên kênh, độ dài, vị trí và trạng thái phát). Ứng dụng đọc thông tin này qua quyền <i>Truy cập thông báo</i> của Android, chỉ để biết video nào đang phát và đồng bộ lời dịch theo đúng thời điểm.</li>
-  <li><b>Tìm phụ đề của video:</b> tiêu đề và tên kênh được gửi tới YouTube để tìm đúng video và tải phụ đề công khai của video đó. Việc này tuân theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</li>
-  <li><b>Dịch phụ đề:</b> ở bản thử nghiệm, phụ đề được dịch ngay trên điện thoại bằng Google ML Kit và không gửi lên mạng. Ở các phiên bản có dịch bằng AI, câu phụ đề được gửi tới Google Gemini API để dịch.</li>
-  <li><b>Âm thanh video đang phát</b> (chỉ ở phiên bản có tính năng này, và chỉ khi bạn đồng ý trong hộp thoại của Android). Ứng dụng thu âm thanh mà video đang phát ra, không thu micro. Âm thanh được gửi tới Google Gemini API để nghe và dịch, không được lưu lại. Việc đo giọng nam hay nữ của người nói được tính ngay trên máy.</li>
-  <li><b>Giọng đọc:</b> câu dịch được đọc bằng công cụ chuyển văn bản thành giọng nói của máy (ví dụ Google Text-to-Speech). Một số giọng chất lượng cao có thể gửi câu cần đọc tới máy chủ của nhà cung cấp giọng đọc.</li>
-  <li><b>API key</b> (nếu bạn tự nhập): chỉ lưu trên điện thoại của bạn và chỉ dùng để gọi Google Gemini API.</li>
-  <li><b>Cài đặt và bản dịch đã lưu</b> (bộ nhớ đệm): chỉ lưu trên điện thoại. Gỡ ứng dụng hoặc xóa dữ liệu ứng dụng sẽ xóa toàn bộ.</li>
-  <li><b>Dữ liệu chẩn đoán của Google ML Kit:</b> thư viện ML Kit tự gửi cho Google một số thông tin kỹ thuật (đời máy, phiên bản Android, phiên bản ứng dụng, mã cài đặt ẩn danh, thời gian xử lý, mã lỗi, cặp ngôn ngữ đã chọn) để chẩn đoán lỗi và thống kê sử dụng. Xem <a href="https://developers.google.com/ml-kit/android-data-disclosure">trang công bố dữ liệu của ML Kit</a>.</li>
+  <li><b>Thông tin video đang phát</b> (tiêu đề, tên kênh, độ dài, vị trí và trạng thái phát), đọc qua quyền <i>Truy cập thông báo</i> của Android, chỉ để biết video nào đang phát và đồng bộ lời dịch.</li>
+  <li><b>Tìm phụ đề:</b> tiêu đề và tên kênh được gửi tới YouTube để tìm đúng video và tải phụ đề công khai của video đó.</li>
+  <li><b>Dịch phụ đề:</b> câu phụ đề được gửi tới nền tảng AI của bạn để dịch.</li>
+  <li><b>Âm thanh video đang phát</b> (chỉ khi bạn đồng ý trong hộp thoại ghi màn hình của Android): ứng dụng thu âm thanh mà video phát ra và gửi tới Google Gemini API để nghe và dịch; âm thanh không được lưu lại. Việc nhận giọng người nói là nam hay nữ được tính ngay trên điện thoại.</li>
+  <li><b>Giọng đọc:</b> bằng công cụ đọc của máy (ví dụ Google Text-to-Speech, một số giọng có thể gửi câu cần đọc tới nhà cung cấp giọng) hoặc giọng AI chạy ngay trên điện thoại.</li>
 </ul>
 
-<h2>3. Bên thứ ba nhận dữ liệu</h2>
+<h3>Phiên dịch trực tiếp</h3>
 <ul>
-  <li>Google (YouTube, ML Kit, Gemini API, Text-to-Speech), theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a> và <a href="https://ai.google.dev/gemini-api/terms">Điều khoản Gemini API</a>.</li>
+  <li><b>Micro:</b> chỉ khi bạn bật Phiên dịch, âm thanh micro được gửi liên tục tới Google Gemini API (Live Translate) để dịch, cho tới khi bạn dừng. Âm thanh không được lưu lại.</li>
 </ul>
-<p>Dữ liệu chỉ được gửi để thực hiện chức năng dịch mà bạn đã bật, và luôn được mã hóa khi truyền (HTTPS).</p>
+
+<h3>Dịch thuật (bong bóng, camera, chữ bôi đen)</h3>
+<ul>
+  <li><b>Hình ảnh màn hình</b> (chỉ khi bạn đồng ý trong hộp thoại ghi màn hình của Android): ứng dụng chụp phần màn hình quanh chỗ bạn chọn và đọc chữ ngay trên điện thoại (Google ML Kit, PaddleOCR). Khi chữ khó đọc (ví dụ chữ viết tay), phần ảnh đó được gửi tới Google Gemini API để đọc.</li>
+  <li><b>Camera</b> (khi bạn mở chế độ Camera): hình từ camera được đọc chữ ngay trên điện thoại; khi bạn dừng hình để đọc kỹ, phần ảnh có thể được gửi tới Gemini nếu chữ khó đọc. Ứng dụng không lưu ảnh camera.</li>
+  <li><b>Chữ cần dịch</b> (chữ đọc được, chữ bạn gõ hoặc bôi đen): được gửi tới nền tảng AI của bạn để dịch. Từ đơn được dịch ngay trên điện thoại.</li>
+</ul>
+
+<h3>Hỏi AI</h3>
+<ul>
+  <li>Câu hỏi, ảnh, tệp và vùng màn hình bạn đính kèm được gửi tới nền tảng AI của bạn để trả lời. Khi bạn nói bằng micro, đoạn ghi âm được gửi tới Groq (Whisper) hoặc Google Gemini để chuyển thành chữ.</li>
+  <li>Với câu hỏi cần thông tin mới, câu hỏi có thể được dùng để tra trên Internet qua Google Search (Gemini) hoặc công cụ tra web của Groq.</li>
+  <li>Cuộc trò chuyện chỉ nằm trong bộ nhớ của ứng dụng và bị xóa khi bạn tắt bong bóng.</li>
+</ul>
+
+<h3>Đọc sách</h3>
+<ul>
+  <li>Tài liệu bạn mở hoặc chia sẻ cho ứng dụng (PDF, Word, EPUB, ảnh…) được sao chép vào bộ nhớ riêng của ứng dụng trên điện thoại. Đoạn văn được gửi tới nền tảng AI của bạn để dịch; trang không có lớp chữ được đọc chữ ngay trên điện thoại.</li>
+  <li>Bản dịch, tô sáng, ghi chú, dấu trang và Sổ từ vựng được lưu trên điện thoại. Tô sáng và ghi chú chỉ được ghi vào tệp gốc khi bạn cho phép.</li>
+</ul>
+
+<h3>Dữ liệu khác</h3>
+<ul>
+  <li><b>API key</b> bạn nhập: lưu trên điện thoại và chỉ được gửi tới đúng nền tảng của key đó. Nhà phát triển không nhận key của bạn.</li>
+  <li><b>Tải model:</b> ứng dụng tải các model đọc chữ và giọng đọc từ huggingface.co và github.com khi cần. Không có dữ liệu của bạn được gửi kèm.</li>
+  <li><b>Cập nhật ứng dụng:</b> ứng dụng hỏi Google Play xem có bản mới không (Play In-App Updates).</li>
+  <li><b>Chẩn đoán của Google ML Kit:</b> thư viện ML Kit tự gửi cho Google một số thông tin kỹ thuật (đời máy, phiên bản Android và ứng dụng, mã cài đặt ẩn danh, thời gian xử lý, mã lỗi, cặp ngôn ngữ) để chẩn đoán lỗi. Xem <a href="https://developers.google.com/ml-kit/android-data-disclosure">trang công bố dữ liệu của ML Kit</a>.</li>
+</ul>
+
+<h2>3. Nền tảng AI nhận dữ liệu</h2>
+<p>Dữ liệu ở mục 2 chỉ được gửi tới nền tảng mà bạn đã nhập API key, theo điều khoản của chính nền tảng đó:</p>
+<ul>
+  <li><b>Google Gemini API</b> (<a href="https://ai.google.dev/gemini-api/terms">Điều khoản</a>). Với <b>key miễn phí</b>, Google có thể dùng nội dung gửi lên (chữ, ảnh, âm thanh) để cải thiện sản phẩm và người duyệt của Google có thể đọc nội dung đó; vì vậy đừng dùng ứng dụng với thông tin nhạy cảm khi dùng key miễn phí. Với key trả phí, Google không dùng nội dung để huấn luyện.</li>
+  <li><b>Groq</b> (<a href="https://groq.com/privacy-policy">Chính sách</a>): theo mặc định không lưu và không dùng nội dung để huấn luyện; có thể lưu tạm tối đa 30 ngày khi có lỗi hoặc nghi lạm dụng.</li>
+  <li><b>OpenAI, Anthropic, DeepSeek</b> hoặc nền tảng khác mà bạn tự thêm: theo chính sách của nền tảng đó.</li>
+  <li><b>Google</b> (YouTube, ML Kit, Google Play), theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</li>
+</ul>
 
 <h2>4. Quyền Android ứng dụng sử dụng</h2>
 <ul>
   <li><b>Hiển thị trên ứng dụng khác:</b> để vẽ bong bóng dịch.</li>
-  <li><b>Truy cập thông báo:</b> để đọc thông tin video đang phát như mục 2.</li>
-  <li><b>Thông báo:</b> để hiện thông báo "đang chạy" khi bong bóng bật.</li>
-  <li><b>Ghi màn hình / thu âm thanh</b> (chỉ ở phiên bản có tính năng này): để thu âm thanh video đang phát như mục 2.</li>
+  <li><b>Truy cập thông báo:</b> để đọc thông tin video đang phát (mục 2).</li>
+  <li><b>Thông báo:</b> để hiện thông báo khi bong bóng hoặc việc dịch cả sách đang chạy.</li>
+  <li><b>Ghi màn hình / thu âm thanh:</b> Android hỏi mỗi lần, để đọc chữ trên màn hình và thu âm thanh video đang phát (mục 2).</li>
+  <li><b>Micro:</b> cho Phiên dịch trực tiếp và nói câu hỏi trong Hỏi AI.</li>
+  <li><b>Camera:</b> cho chế độ Camera của Dịch thuật.</li>
+  <li><b>Tệp:</b> ứng dụng chỉ đọc tệp bạn tự chọn hoặc chia sẻ cho nó qua trình chọn tệp của Android.</li>
 </ul>
 <p>Bạn có thể tắt bong bóng hoặc thu hồi các quyền này bất cứ lúc nào trong phần Cài đặt của Android.</p>
 
 <h2>5. Lưu trữ và xóa dữ liệu</h2>
-<p>Ứng dụng không lưu dữ liệu của bạn trên máy chủ nào. Mọi dữ liệu cục bộ sẽ bị xóa khi bạn gỡ ứng dụng hoặc chọn "Xóa dữ liệu" trong phần thông tin ứng dụng.</p>
+<p>Nhà phát triển không lưu dữ liệu của bạn trên máy chủ nào. Nếu bạn bật sao lưu của Android, Android có thể sao lưu cài đặt của ứng dụng (kể cả API key) và Sổ từ vựng vào tài khoản Google của bạn để khôi phục khi đổi máy; tài liệu, model và bộ nhớ đệm không được sao lưu. Mọi dữ liệu trên điện thoại bị xóa khi bạn gỡ ứng dụng hoặc chọn "Xóa dữ liệu" trong phần thông tin ứng dụng.</p>
 
-<h2>6. Trẻ em</h2>
+<h2>6. Độ tuổi</h2>
 <p>Ứng dụng dành cho người từ 18 tuổi trở lên và không hướng tới trẻ em.</p>
 
 <h2>7. Thay đổi chính sách</h2>
-<p>Khi ứng dụng có thêm tính năng mới (ví dụ quảng cáo hoặc mua trong ứng dụng), chính sách này sẽ được cập nhật tại trang này, kèm ngày hiệu lực mới.</p>
+<p>Khi ứng dụng thay đổi cách dùng dữ liệu, chính sách này sẽ được cập nhật tại trang này, kèm ngày hiệu lực mới.</p>
 
 <h2>8. Liên hệ</h2>
 <p>Mọi câu hỏi về quyền riêng tư, vui lòng gửi email tới duongbk24.dev@gmail.com.</p>
@@ -82,54 +121,92 @@
 
 <section id="en" class="lang">
 <h1>Privacy Policy – AI Bubble Translator</h1>
-<p class="meta">Effective November 24, 2026 · Developer: T&amp;C Universe · Contact: duongbk24.dev@gmail.com</p>
+<p class="meta">Effective December 15, 2026 · Developer: T&amp;C Universe · Contact: duongbk24.dev@gmail.com</p>
 
-<p>AI Bubble Translator ("the app") shows a floating bubble that translates and dubs the video you are watching in another app. This policy explains what data the app accesses, why, and where it is sent.</p>
+<p>AI Bubble Translator ("the app") shows a floating bubble that dubs videos, interprets live speech, translates text on the screen and through the camera, offers a bilingual book reader and lets you ask an AI. This policy explains what data the app accesses, why, and where it is sent.</p>
 
-<h2>1. What the app does not do</h2>
+<h2>1. General principles</h2>
 <ul>
   <li>No account is required. The app does not collect your name, email, phone number or location.</li>
-  <li>The app has no server of its own that stores your data.</li>
-  <li>The app does not sell your data or use it for advertising.</li>
+  <li>The developer has no server that receives or stores your data. The app sends data <b>directly from your phone</b> to the AI platform whose API key you entered, using your own key.</li>
+  <li>The app does not sell your data, shows no ads and does not use your data for advertising.</li>
   <li>The app does not read your messages or the content of your other notifications.</li>
-  <li>The app does not record your voice through the microphone.</li>
+  <li>Data is sent only while you use a feature that needs it, and is always encrypted in transit (HTTPS).</li>
 </ul>
 
-<h2>2. Data the app accesses and how it is used</h2>
+<h2>2. Data the app accesses, by feature</h2>
+
+<h3>Video dubbing</h3>
 <ul>
   <li><b>Information about the video that is playing</b> (title, channel name, duration, playback position and state), read through Android's <i>Notification access</i> permission, only to identify the video and keep the translation in sync.</li>
-  <li><b>Caption lookup:</b> the title and channel name are sent to YouTube to find the video and download its public captions, subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-  <li><b>Caption translation:</b> in the test edition, captions are translated on the device with Google ML Kit and are not sent over the network. In editions with AI translation, caption sentences are sent to the Google Gemini API for translation.</li>
-  <li><b>Audio of the playing video</b> (only in editions with this feature, and only after you accept Android's consent dialog). The app captures the audio the video is playing, not the microphone. The audio is sent to the Google Gemini API for transcription and translation and is not stored. Detecting whether the speaker's voice is male or female is done on the device.</li>
-  <li><b>Voice output:</b> translations are read aloud by the device's text-to-speech engine (for example Google Text-to-Speech). Some high-quality voices may send the text to the voice provider's servers.</li>
-  <li><b>API key</b> (if you enter one): stored only on your device and used only to call the Google Gemini API.</li>
-  <li><b>Settings and cached translations:</b> stored only on your device and removed when you uninstall the app or clear its data.</li>
-  <li><b>Google ML Kit diagnostics:</b> the ML Kit library sends Google technical information (device model, Android version, app version, a non-identifying installation ID, latency, error codes, selected language pair) for diagnostics and usage analytics. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
+  <li><b>Caption lookup:</b> the title and channel name are sent to YouTube to find the video and download its public captions.</li>
+  <li><b>Caption translation:</b> caption sentences are sent to your AI platform for translation.</li>
+  <li><b>Audio of the playing video</b> (only after you accept Android's screen-recording consent): the app captures the audio the video plays and sends it to the Google Gemini API for transcription and translation; it is not stored. Whether the speaker's voice is male or female is detected on the phone.</li>
+  <li><b>Voice output:</b> by the device's text-to-speech engine (for example Google Text-to-Speech; some voices may send the text to the voice provider) or by an AI voice that runs on the phone.</li>
 </ul>
 
-<h2>3. Third parties that receive data</h2>
+<h3>Live interpreter</h3>
 <ul>
-  <li>Google (YouTube, ML Kit, Gemini API, Text-to-Speech), under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>.</li>
+  <li><b>Microphone:</b> only while you run the interpreter, the microphone's audio is streamed to the Google Gemini API (Live Translate) for translation until you stop it. The audio is not stored.</li>
 </ul>
-<p>Data is sent only to perform the translation you turned on, and is always encrypted in transit (HTTPS).</p>
+
+<h3>Translate (bubble, camera, selected text)</h3>
+<ul>
+  <li><b>Screen images</b> (only after you accept Android's screen-recording consent): the app captures the part of the screen around the spot you choose and reads the text on the phone (Google ML Kit, PaddleOCR). When the text is hard to read (for example handwriting), that part of the image is sent to the Google Gemini API to read it.</li>
+  <li><b>Camera</b> (when you open Camera mode): camera frames are read on the phone; when you freeze the picture to read it closely, that part of the image may be sent to Gemini if the text is hard to read. Camera images are not stored.</li>
+  <li><b>Text to translate</b> (text that was read, typed or selected): sent to your AI platform for translation. Single words are translated on the phone.</li>
+</ul>
+
+<h3>Ask AI</h3>
+<ul>
+  <li>Your questions and the photos, files and screen areas you attach are sent to your AI platform to answer them. When you speak, the recording is sent to Groq (Whisper) or Google Gemini to turn it into text.</li>
+  <li>For questions that need current information, the question may be used to search the web through Google Search (Gemini) or Groq's web search tool.</li>
+  <li>The conversation is kept only in the app's memory and is erased when you turn the bubble off.</li>
+</ul>
+
+<h3>Reader</h3>
+<ul>
+  <li>Documents you open or share with the app (PDF, Word, EPUB, images…) are copied into the app's private storage on the phone. Paragraphs are sent to your AI platform for translation; pages without a text layer are read on the phone.</li>
+  <li>Translations, highlights, notes, bookmarks and the vocabulary list are stored on the phone. Highlights and notes are written into the original file only if you allow it.</li>
+</ul>
+
+<h3>Other data</h3>
+<ul>
+  <li><b>API keys</b> you enter: stored on the phone and sent only to the platform each key belongs to. The developer never receives your keys.</li>
+  <li><b>Model downloads:</b> the app downloads text-reading and voice models from huggingface.co and github.com when needed. None of your data is sent with these requests.</li>
+  <li><b>App updates:</b> the app asks Google Play whether a newer version is available (Play In-App Updates).</li>
+  <li><b>Google ML Kit diagnostics:</b> the ML Kit library sends Google technical information (device model, Android and app version, a non-identifying installation ID, latency, error codes, language pair) for diagnostics. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
+</ul>
+
+<h2>3. AI platforms that receive data</h2>
+<p>The data in section 2 is sent only to the platforms whose API keys you entered, under each platform's own terms:</p>
+<ul>
+  <li><b>Google Gemini API</b> (<a href="https://ai.google.dev/gemini-api/terms">Terms</a>). With a <b>free key</b>, Google may use the content sent (text, images, audio) to improve its products, and human reviewers may read it; do not use the app with sensitive information on a free key. With a paid key, Google does not use the content for training.</li>
+  <li><b>Groq</b> (<a href="https://groq.com/privacy-policy">Policy</a>): by default does not retain content or train on it; it may keep logs for up to 30 days in case of errors or suspected abuse.</li>
+  <li><b>OpenAI, Anthropic, DeepSeek</b> or another platform you add yourself: under that platform's policy.</li>
+  <li><b>Google</b> (YouTube, ML Kit, Google Play), under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
 
 <h2>4. Android permissions</h2>
 <ul>
   <li><b>Display over other apps:</b> to draw the translation bubble.</li>
-  <li><b>Notification access:</b> to read the playing video's information as described in section 2.</li>
-  <li><b>Notifications:</b> to show the "running" notification while the bubble is on.</li>
-  <li><b>Screen recording / audio capture</b> (only in editions with this feature): to capture the playing video's audio as described in section 2.</li>
+  <li><b>Notification access:</b> to read the playing video's information (section 2).</li>
+  <li><b>Notifications:</b> to show a notification while the bubble or a whole-book translation is running.</li>
+  <li><b>Screen recording / audio capture:</b> asked by Android each time, to read text on the screen and capture the playing video's audio (section 2).</li>
+  <li><b>Microphone:</b> for the live interpreter and for speaking questions in Ask AI.</li>
+  <li><b>Camera:</b> for Translate's Camera mode.</li>
+  <li><b>Files:</b> the app only reads files you pick or share with it through Android's file picker.</li>
 </ul>
 <p>You can turn off the bubble or revoke these permissions at any time in Android Settings.</p>
 
 <h2>5. Retention and deletion</h2>
-<p>The app does not store your data on any server. All local data is deleted when you uninstall the app or choose "Clear data" in its app info screen.</p>
+<p>The developer does not store your data on any server. If Android backup is on, Android may back up the app's settings (including API keys) and the vocabulary list to your Google account so they can be restored on a new phone; documents, models and caches are not backed up. All data on the phone is deleted when you uninstall the app or choose "Clear data" in its app info screen.</p>
 
-<h2>6. Children</h2>
+<h2>6. Age</h2>
 <p>The app is intended for users aged 18 and over and is not directed to children.</p>
 
 <h2>7. Changes</h2>
-<p>When the app adds new features (for example ads or in-app purchases), this policy will be updated on this page with a new effective date.</p>
+<p>When the app changes how it uses data, this policy will be updated on this page with a new effective date.</p>
 
 <h2>8. Contact</h2>
 <p>For any privacy question, email duongbk24.dev@gmail.com.</p>
