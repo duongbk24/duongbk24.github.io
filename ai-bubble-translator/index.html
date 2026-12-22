@@ -28,15 +28,15 @@
 
 <section id="vi" class="lang">
 <h1>Chính sách quyền riêng tư – AI Bubble Translator</h1>
-<p class="meta">Hiệu lực từ ngày 15/12/2026 · Nhà phát triển: T&amp;C Universe · Liên hệ: duongbk24.dev@gmail.com</p>
+<p class="meta">Hiệu lực từ ngày 22/12/2026 · Nhà phát triển: T&amp;C Universe · Liên hệ: duongbk24.dev@gmail.com</p>
 
 <p>AI Bubble Translator ("ứng dụng") hiển thị một bong bóng nổi để thuyết minh video, phiên dịch trực tiếp, dịch chữ trên màn hình và qua camera, đọc sách song ngữ và hỏi AI. Chính sách này giải thích ứng dụng truy cập những dữ liệu nào, dùng để làm gì và gửi đi đâu.</p>
 
 <h2>1. Nguyên tắc chung</h2>
 <ul>
-  <li>Không cần tài khoản. Ứng dụng không thu thập tên, email, số điện thoại hay vị trí của bạn.</li>
+  <li>Không cần tài khoản. Ứng dụng không thu thập tên, email hay số điện thoại của bạn, và không xin quyền vị trí.</li>
   <li>Nhà phát triển không có máy chủ nhận hay lưu dữ liệu của bạn. Ứng dụng gửi dữ liệu <b>thẳng từ điện thoại</b> tới nền tảng AI mà bạn đã nhập API key, bằng key của chính bạn.</li>
-  <li>Không bán dữ liệu, không có quảng cáo, không dùng dữ liệu để quảng cáo.</li>
+  <li>Không bán dữ liệu. Bản miễn phí có quảng cáo của Google AdMob, chỉ hiện trong màn hình của ứng dụng, không bao giờ hiện trên ứng dụng khác (mục "Quảng cáo và mua bản đầy đủ" bên dưới). Người đã mua bản đầy đủ không thấy quảng cáo.</li>
   <li>Không đọc tin nhắn hay nội dung các thông báo khác của bạn.</li>
   <li>Dữ liệu chỉ được gửi khi bạn dùng tính năng cần đến nó, và luôn được mã hóa khi truyền (HTTPS).</li>
 </ul>
@@ -77,6 +77,13 @@
   <li>Bản dịch, tô sáng, ghi chú, dấu trang và Sổ từ vựng được lưu trên điện thoại. Tô sáng và ghi chú chỉ được ghi vào tệp gốc khi bạn cho phép.</li>
 </ul>
 
+<h3>Quảng cáo và mua bản đầy đủ</h3>
+<ul>
+  <li><b>Dùng thử và thời gian dùng miễn phí:</b> ngày bắt đầu dùng thử và số phút còn lại được lưu trên điện thoại, không gửi đi đâu.</li>
+  <li><b>Quảng cáo (Google AdMob):</b> ở bản miễn phí, khi bạn chọn xem quảng cáo để có thêm thời gian, hoặc khi chuyển trang trong màn hình đọc sách/camera, ứng dụng hiện quảng cáo của Google AdMob. Google Mobile Ads SDK có thể thu thập mã quảng cáo của thiết bị (Advertising ID), địa chỉ IP (suy ra vị trí gần đúng), thông tin thiết bị, tương tác với quảng cáo và nhật ký lỗi, để hiện quảng cáo, đo lường và chống gian lận. Nội dung quảng cáo được giới hạn ở mức phù hợp cho thanh thiếu niên. Bạn có thể đặt lại hoặc xóa mã quảng cáo trong Cài đặt của Android (Google → Quảng cáo). Xem <a href="https://policies.google.com/technologies/partner-sites">cách Google dùng dữ liệu từ ứng dụng đối tác</a>.</li>
+  <li><b>Mua bản đầy đủ (Google Play):</b> việc thanh toán do Google Play xử lý; ứng dụng không nhận thông tin thẻ hay tài khoản thanh toán của bạn. Ứng dụng hỏi Google Play xem tài khoản của bạn đã mua chưa (để bỏ quảng cáo và khôi phục khi cài lại), và lưu trạng thái đã mua trên điện thoại.</li>
+</ul>
+
 <h3>Dữ liệu khác</h3>
 <ul>
   <li><b>API key</b> bạn nhập: lưu trên điện thoại và chỉ được gửi tới đúng nền tảng của key đó. Nhà phát triển không nhận key của bạn.</li>
@@ -86,12 +93,12 @@
 </ul>
 
 <h2>3. Nền tảng AI nhận dữ liệu</h2>
-<p>Dữ liệu ở mục 2 chỉ được gửi tới nền tảng mà bạn đã nhập API key, theo điều khoản của chính nền tảng đó:</p>
+<p>Dữ liệu dịch và hỏi đáp ở mục 2 chỉ được gửi tới nền tảng mà bạn đã nhập API key, theo điều khoản của chính nền tảng đó. Dữ liệu quảng cáo và mua hàng đi tới Google như mô tả ở mục 2.</p>
 <ul>
   <li><b>Google Gemini API</b> (<a href="https://ai.google.dev/gemini-api/terms">Điều khoản</a>). Với <b>key miễn phí</b>, Google có thể dùng nội dung gửi lên (chữ, ảnh, âm thanh) để cải thiện sản phẩm và người duyệt của Google có thể đọc nội dung đó; vì vậy đừng dùng ứng dụng với thông tin nhạy cảm khi dùng key miễn phí. Với key trả phí, Google không dùng nội dung để huấn luyện.</li>
   <li><b>Groq</b> (<a href="https://groq.com/privacy-policy">Chính sách</a>): theo mặc định không lưu và không dùng nội dung để huấn luyện; có thể lưu tạm tối đa 30 ngày khi có lỗi hoặc nghi lạm dụng.</li>
   <li><b>OpenAI, Anthropic, DeepSeek</b> hoặc nền tảng khác mà bạn tự thêm: theo chính sách của nền tảng đó.</li>
-  <li><b>Google</b> (YouTube, ML Kit, Google Play), theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</li>
+  <li><b>Google</b> (YouTube, ML Kit, Google Play, Google AdMob), theo <a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</li>
 </ul>
 
 <h2>4. Quyền Android ứng dụng sử dụng</h2>
@@ -102,12 +109,13 @@
   <li><b>Ghi màn hình / thu âm thanh:</b> Android hỏi mỗi lần, để đọc chữ trên màn hình và thu âm thanh video đang phát (mục 2).</li>
   <li><b>Micro:</b> cho Phiên dịch trực tiếp và nói câu hỏi trong Hỏi AI.</li>
   <li><b>Camera:</b> cho chế độ Camera của Dịch thuật.</li>
+  <li><b>Mã quảng cáo, thanh toán Google Play:</b> cho quảng cáo AdMob và việc mua bản đầy đủ.</li>
   <li><b>Tệp:</b> ứng dụng chỉ đọc tệp bạn tự chọn hoặc chia sẻ cho nó qua trình chọn tệp của Android.</li>
 </ul>
 <p>Bạn có thể tắt bong bóng hoặc thu hồi các quyền này bất cứ lúc nào trong phần Cài đặt của Android.</p>
 
 <h2>5. Lưu trữ và xóa dữ liệu</h2>
-<p>Nhà phát triển không lưu dữ liệu của bạn trên máy chủ nào. Nếu bạn bật sao lưu của Android, Android có thể sao lưu cài đặt của ứng dụng (kể cả API key) và Sổ từ vựng vào tài khoản Google của bạn để khôi phục khi đổi máy; tài liệu, model và bộ nhớ đệm không được sao lưu. Mọi dữ liệu trên điện thoại bị xóa khi bạn gỡ ứng dụng hoặc chọn "Xóa dữ liệu" trong phần thông tin ứng dụng.</p>
+<p>Nhà phát triển không lưu dữ liệu của bạn trên máy chủ nào (dữ liệu quảng cáo do Google AdMob xử lý theo chính sách của Google). Nếu bạn bật sao lưu của Android, Android có thể sao lưu cài đặt của ứng dụng (kể cả API key) và Sổ từ vựng vào tài khoản Google của bạn để khôi phục khi đổi máy; tài liệu, model và bộ nhớ đệm không được sao lưu. Mọi dữ liệu trên điện thoại bị xóa khi bạn gỡ ứng dụng hoặc chọn "Xóa dữ liệu" trong phần thông tin ứng dụng.</p>
 
 <h2>6. Độ tuổi</h2>
 <p>Ứng dụng dành cho người từ 18 tuổi trở lên và không hướng tới trẻ em.</p>
@@ -121,15 +129,15 @@
 
 <section id="en" class="lang">
 <h1>Privacy Policy – AI Bubble Translator</h1>
-<p class="meta">Effective December 15, 2026 · Developer: T&amp;C Universe · Contact: duongbk24.dev@gmail.com</p>
+<p class="meta">Effective December 22, 2026 · Developer: T&amp;C Universe · Contact: duongbk24.dev@gmail.com</p>
 
 <p>AI Bubble Translator ("the app") shows a floating bubble that dubs videos, interprets live speech, translates text on the screen and through the camera, offers a bilingual book reader and lets you ask an AI. This policy explains what data the app accesses, why, and where it is sent.</p>
 
 <h2>1. General principles</h2>
 <ul>
-  <li>No account is required. The app does not collect your name, email, phone number or location.</li>
+  <li>No account is required. The app does not collect your name, email or phone number, and does not ask for the location permission.</li>
   <li>The developer has no server that receives or stores your data. The app sends data <b>directly from your phone</b> to the AI platform whose API key you entered, using your own key.</li>
-  <li>The app does not sell your data, shows no ads and does not use your data for advertising.</li>
+  <li>The app does not sell your data. The free version shows Google AdMob ads, only inside the app's own screens and never over other apps (see "Ads and the full version" below). Users who bought the full version see no ads.</li>
   <li>The app does not read your messages or the content of your other notifications.</li>
   <li>Data is sent only while you use a feature that needs it, and is always encrypted in transit (HTTPS).</li>
 </ul>
@@ -170,6 +178,13 @@
   <li>Translations, highlights, notes, bookmarks and the vocabulary list are stored on the phone. Highlights and notes are written into the original file only if you allow it.</li>
 </ul>
 
+<h3>Ads and the full version</h3>
+<ul>
+  <li><b>Trial and free time:</b> the trial start date and the minutes left are stored on the phone and are not sent anywhere.</li>
+  <li><b>Ads (Google AdMob):</b> in the free version, when you choose to watch an ad for more time, or at a page change in the reader or camera screens, the app shows Google AdMob ads. The Google Mobile Ads SDK may collect the device's advertising ID, the IP address (from which an approximate location is inferred), device information, ad interactions and crash logs, to serve and measure ads and to prevent fraud. Ad content is limited to a teen-appropriate level. You can reset or delete your advertising ID in Android Settings (Google → Ads). See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from partner apps</a>.</li>
+  <li><b>Buying the full version (Google Play):</b> payment is handled by Google Play; the app never receives your card or payment account details. The app asks Google Play whether your account has bought the full version (to remove ads and to restore it after reinstalling) and stores that status on the phone.</li>
+</ul>
+
 <h3>Other data</h3>
 <ul>
   <li><b>API keys</b> you enter: stored on the phone and sent only to the platform each key belongs to. The developer never receives your keys.</li>
@@ -179,12 +194,12 @@
 </ul>
 
 <h2>3. AI platforms that receive data</h2>
-<p>The data in section 2 is sent only to the platforms whose API keys you entered, under each platform's own terms:</p>
+<p>The translation and question data in section 2 is sent only to the platforms whose API keys you entered, under each platform's own terms. Ad and purchase data goes to Google as described in section 2.</p>
 <ul>
   <li><b>Google Gemini API</b> (<a href="https://ai.google.dev/gemini-api/terms">Terms</a>). With a <b>free key</b>, Google may use the content sent (text, images, audio) to improve its products, and human reviewers may read it; do not use the app with sensitive information on a free key. With a paid key, Google does not use the content for training.</li>
   <li><b>Groq</b> (<a href="https://groq.com/privacy-policy">Policy</a>): by default does not retain content or train on it; it may keep logs for up to 30 days in case of errors or suspected abuse.</li>
   <li><b>OpenAI, Anthropic, DeepSeek</b> or another platform you add yourself: under that platform's policy.</li>
-  <li><b>Google</b> (YouTube, ML Kit, Google Play), under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><b>Google</b> (YouTube, ML Kit, Google Play, Google AdMob), under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 </ul>
 
 <h2>4. Android permissions</h2>
@@ -195,12 +210,13 @@
   <li><b>Screen recording / audio capture:</b> asked by Android each time, to read text on the screen and capture the playing video's audio (section 2).</li>
   <li><b>Microphone:</b> for the live interpreter and for speaking questions in Ask AI.</li>
   <li><b>Camera:</b> for Translate's Camera mode.</li>
+  <li><b>Advertising ID, Google Play billing:</b> for AdMob ads and buying the full version.</li>
   <li><b>Files:</b> the app only reads files you pick or share with it through Android's file picker.</li>
 </ul>
 <p>You can turn off the bubble or revoke these permissions at any time in Android Settings.</p>
 
 <h2>5. Retention and deletion</h2>
-<p>The developer does not store your data on any server. If Android backup is on, Android may back up the app's settings (including API keys) and the vocabulary list to your Google account so they can be restored on a new phone; documents, models and caches are not backed up. All data on the phone is deleted when you uninstall the app or choose "Clear data" in its app info screen.</p>
+<p>The developer does not store your data on any server (ad data is handled by Google AdMob under Google's policy). If Android backup is on, Android may back up the app's settings (including API keys) and the vocabulary list to your Google account so they can be restored on a new phone; documents, models and caches are not backed up. All data on the phone is deleted when you uninstall the app or choose "Clear data" in its app info screen.</p>
 
 <h2>6. Age</h2>
 <p>The app is intended for users aged 18 and over and is not directed to children.</p>
